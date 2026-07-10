@@ -1,5 +1,6 @@
 {
-  "name": "notes-app-10july",
+  "author": "Abdelrahman Shelby" ,
+  "name": "Notes-App-Project",
   "private": true,
   "version": "0.0.0",
   "type": "module",

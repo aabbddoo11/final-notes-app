@@ -146,6 +146,7 @@
   cursor: not-allowed;
   
 }
+.added{direction: rtl;}
 
 .note-header {
   display: flex;

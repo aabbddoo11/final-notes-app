@@ -84,12 +84,13 @@ function NoteItem({ note, deleteNote, updateNote }) {
         {note.content}
       </p>
 
-      {note.createdAt && (
-        <p className="note-date">
-          Added On: {note.createdAt}
-        </p>
-      )}
-    </article>
+<p className="added">
+  📅 {new Date(note.addedOn).toLocaleDateString()} • 🕒{" "}
+  {new Date(note.addedOn).toLocaleTimeString([], {
+    hour: "2-digit",
+    minute: "2-digit",
+  })}
+</p>    </article>
   );
 }
 

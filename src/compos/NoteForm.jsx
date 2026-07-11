@@ -7,15 +7,13 @@ function NoteForm({ addNote }) {
   function handleSubmit(e) {
     e.preventDefault();
 
-    if (!title.trim() || !content.trim()) {
-      alert("Please fill in all fields!");
-      return;
-    }
+    
 
     const note = {
       id: Date.now(),
       title,
       content,
+        addedOn: new Date().toISOString(),
     };
 
     addNote(note);
